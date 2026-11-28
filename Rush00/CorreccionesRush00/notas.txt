@@ -1,0 +1,188 @@
+0
+0
+0
+0
+0
+0
+0
+0
+^C
+➜  ex00 git:(master) ✗ vim main.c                                                                
+➜  ex00 git:(master) ✗ vim -p *
+4 files to edit
+➜  ex00 git:(master) ✗ gcc -Wall -Werror -Wextra main.c rush04.c ft_putchar.c -o cubes && ./cubes
+rush04.c: In function ‘initial_line_print’:
+rush04.c:26:31: error: ‘INT_MAX’ undeclared (first use in this function)
+   26 |   if (col_nb != 0 && col_nb % INT_MAX == 0)
+      |                               ^~~~~~~
+rush04.c:18:1: note: ‘INT_MAX’ is defined in header ‘<limits.h>’; did you forget to ‘#include <limits.h>’?
+   17 | #include <stdio.h>
+  +++ |+#include <limits.h>
+   18 | void initial_line_print(int x)
+rush04.c:26:31: note: each undeclared identifier is reported only once for each function it appears in
+   26 |   if (col_nb != 0 && col_nb % INT_MAX == 0)
+      |                               ^~~~~~~
+➜  ex00 git:(master) ✗ vim -p *                                                                  
+4 files to edit
+➜  ex00 git:(master) ✗ gcc -Wall -Werror -Wextra main.c rush04.c ft_putchar.c -o cubes && ./cubes
+^[[A^[[A^C
+➜  ex00 git:(master) ✗ vim -p *                                                                  
+4 files to edit
+➜  ex00 git:(master) ✗ git restore
+fatal: you must specify path(s) to restore
+➜  ex00 git:(master) ✗ cd ..
+➜  intra-uuid-7513dde2-1142-4b38-bcf2-7f87b6da3cf6-7050727-ignmarti git:(master) ✗ git restore
+fatal: you must specify path(s) to restore
+➜  intra-uuid-7513dde2-1142-4b38-bcf2-7f87b6da3cf6-7050727-ignmarti git:(master) ✗ git restore .
+➜  intra-uuid-7513dde2-1142-4b38-bcf2-7f87b6da3cf6-7050727-ignmarti git:(master) ✗ 
+➜  intra-uuid-7513dde2-1142-4b38-bcf2-7f87b6da3cf6-7050727-ignmarti git:(master) ✗ ls
+ex00
+➜  intra-uuid-7513dde2-1142-4b38-bcf2-7f87b6da3cf6-7050727-ignmarti git:(master) ✗ ls ex00
+cubes  ft_putchar.c  main.c  rush04.c
+➜  intra-uuid-7513dde2-1142-4b38-bcf2-7f87b6da3cf6-7050727-ignmarti git:(master) ✗ ls ex00      
+➜  intra-uuid-7513dde2-1142-4b38-bcf2-7f87b6da3cf6-7050727-ignmarti git:(master) ✗ cd ..
+➜  Desktop rm -rf intra-uuid-7513dde2-1142-4b38-bcf2-7f87b6da3cf6-7050727-ignmarti 
+➜  Desktop git clone git@vogsphere.42barcelona.com:vogsphere/intra-uuid-7513dde2-1142-4b38-bcf2-7f87b6da3cf6-7050727-ignmarti
+Cloning into 'intra-uuid-7513dde2-1142-4b38-bcf2-7f87b6da3cf6-7050727-ignmarti'...
+remote: Enumerating objects: 6, done.
+remote: Counting objects: 100% (6/6), done.
+remote: Compressing objects: 100% (5/5), done.
+remote: Total 6 (delta 1), reused 0 (delta 0)
+Receiving objects: 100% (6/6), done.
+Resolving deltas: 100% (1/1), done.
+➜  Desktop cd intra-uuid-7513dde2-1142-4b38-bcf2-7f87b6da3cf6-7050727-ignmarti 
+➜  intra-uuid-7513dde2-1142-4b38-bcf2-7f87b6da3cf6-7050727-ignmarti git:(master) cd ex00 
+➜  ex00 git:(master) ls
+ft_putchar.c  main.c  rush04.c
+➜  ex00 git:(master) vim rush04.c 
+➜  ex00 git:(master) ✗ vim main.c 
+➜  ex00 git:(master) ✗ gcc -Wall -Werror -Wextra main.c rush04.c ft_putchar.c -o cubes && ./cubes
+hello%                                                                                                  ➜  ex00 git:(master) ✗ vim main.c                                                                
+➜  ex00 git:(master) ✗ gcc -Wall -Werror -Wextra main.c rush04.c ft_putchar.c -o cubes && ./cubes
+➜  ex00 git:(master) ✗ vim main.c                                                                
+➜  ex00 git:(master) ✗ vim -p *   
+4 files to edit
+➜  ex00 git:(master) ✗ gcc -Wall -Werror -Wextra main.c rush04.c ft_putchar.c -o cubes && ./cubes
+ABBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBC
+B                                                                                               B
+B                                                                                               B
+B                                                                                               B
+B                                                                                               B
+B                                                                                               B
+B                                                                                               B
+B                                                                                               B
+B                                                                                               B
+CBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBA
+➜  ex00 git:(master) ✗ cat rush04.c 
+➜  ex00 git:(master) ✗ cat main.c 
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   main.c                                             :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: brigollo <marvin@42.fr>                    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/11/01 10:44:24 by brigollo          #+#    #+#             */
+/*   Updated: 2025/11/05 17:43:51 by ignmarti         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+void	rush(int x, int y);
+
+#include <limits.h>
+
+int	main(void)
+{
+	rush('a', '\n');
+	return (0);
+}
+➜  ex00 git:(master) ✗ cat main.c
+➜  ex00 git:(master) ✗ man ascii
+➜  ex00 git:(master) ✗ 
+➜  ex00 git:(master) ✗ vim main.c 
+➜  ex00 git:(master) ✗ gcc -Wall -Werror -Wextra main.c rush04.c ft_putchar.c -o cubes && ./cubes
+main.c: In function ‘main’:
+main.c:17:14: error: unused parameter ‘argc’ [-Werror=unused-parameter]
+   17 | int main(int argc, char **argv)
+      |          ~~~~^~~~
+cc1: all warnings being treated as errors
+➜  ex00 git:(master) ✗ vim main.c                                                                
+➜  ex00 git:(master) ✗ gcc -Wall -Werror -Wextra main.c rush04.c ft_putchar.c -o cubes && ./cubes
+./cubes
+ABBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBC
+B                                                                                               B
+B                                                                                               B
+B                                                                                               B
+B                                                                                               B
+B                                                                                               B
+B                                                                                               B
+B                                                                                               B
+B                                                                                               B
+CBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBA
+➜  ex00 git:(master) ✗ gcc -Wall -Werror -Wextra main.c rush04.c ft_putchar.c -o cubes && ./cubes 
+➜  ex00 git:(master) ✗ vim main.c                                                                
+➜  ex00 git:(master) ✗ gcc -Wall -Werror -Wextra main.c rush04.c ft_putchar.c -o cubes && ./cubes
+main.c:17:10: fatal error: stdlibb.h: No such file or directory
+   17 | #include <stdlibb.h>
+      |          ^~~~~~~~~~~
+compilation terminated.
+➜  ex00 git:(master) ✗ vim main.c                                                                
+➜  ex00 git:(master) ✗ gcc -Wall -Werror -Wextra main.c rush04.c ft_putchar.c -o cubes && ./cubes
+➜  ex00 git:(master) ✗ gcc -Wall -Werror -Wextra main.c rush04.c ft_putchar.c -o cubes && ./cubes a
+➜  ex00 git:(master) ✗ gcc -Wall -Werror -Wextra main.c rush04.c ft_putchar.c -o cubes && ./cubes a b
+Please enter a positive number
+➜  ex00 git:(master) ✗ gcc -Wall -Werror -Wextra main.c rush04.c ft_putchar.c -o cubes && ./cubes 1 2
+A
+C
+➜  ex00 git:(master) ✗ gcc -Wall -Werror -Wextra main.c rush04.c ft_putchar.c -o cubes && ./cubes 5 5
+ABBBC
+B   B
+B   B
+B   B
+CBBBA
+➜  ex00 git:(master) ✗ gcc -Wall -Werror -Wextra main.c rush04.c ft_putchar.c -o cubes && ./cubes 5 5 4
+➜  ex00 git:(master) ✗ echo $?
+1
+➜  ex00 git:(master) ✗ vim main.c                                                                      
+➜  ex00 git:(master) ✗ gcc -Wall -Werror -Wextra main.c rush04.c ft_putchar.c -o cubes && ./cubes 5 5 4
+➜  ex00 git:(master) ✗ echo $?                                                                         
+137
+➜  ex00 git:(master) ✗ vim main.c                                                                      
+➜  ex00 git:(master) ✗ norminette 
+ft_putchar.c: OK!
+rush04.c: Error!
+Error: INCLUDE_START_FILE   (line:  17, col:   1):	Include must be at the start of file
+Error: INCLUDE_START_FILE   (line:  18, col:   1):	Include must be at the start of file
+main.c: Error!
+Error: INCLUDE_START_FILE   (line:  15, col:   1):	Include must be at the start of file
+Error: INCLUDE_START_FILE   (line:  16, col:   1):	Include must be at the start of file
+Error: INCLUDE_START_FILE   (line:  17, col:   1):	Include must be at the start of file
+Error: NL_AFTER_PREPROC     (line:  18, col:   1):	Preprocessor statement must be followed by a newline
+Error: TOO_FEW_TAB          (line:  20, col:  20):	Missing tabs for indent level
+Error: TOO_MANY_INSTR       (line:  20, col:  20):	Too many instructions on a single line
+Error: EXP_NEWLINE          (line:  20, col:  33):	Expected newline after control structure
+Error: VAR_DECL_START_FUNC  (line:  21, col:   1):	Variable declaration not at start of function
+Error: SPACE_REPLACE_TAB    (line:  21, col:   8):	Found space when expecting tab
+Error: DECL_ASSIGN_LINE     (line:  21, col:  11):	Declaration and assignation on a single line
+Error: SPACE_REPLACE_TAB    (line:  22, col:   8):	Found space when expecting tab
+Error: DECL_ASSIGN_LINE     (line:  22, col:  11):	Declaration and assignation on a single line
+Error: NL_AFTER_VAR_DECL    (line:  23, col:   1):	Variable declarations must be followed by a newline
+➜  ex00 git:(master) ✗ cd ..
+➜  intra-uuid-7513dde2-1142-4b38-bcf2-7f87b6da3cf6-7050727-ignmarti git:(master) ✗ cd ..
+➜  Desktop git clone git@vogsphere.42barcelona.com:vogsphere/intra-uuid-7513dde2-1142-4b38-bcf2-7f87b6da3cf6-7050727-ignmarti dlfjdls
+Cloning into 'dlfjdls'...
+remote: Enumerating objects: 6, done.
+remote: Counting objects: 100% (6/6), done.
+remote: Compressing objects: 100% (5/5), done.
+remote: Total 6 (delta 1), reused 0 (delta 0)
+Receiving objects: 100% (6/6), done.
+Resolving deltas: 100% (1/1), done.
+➜  Desktop cd dlfjdls 
+➜  dlfjdls git:(master) cd ex00 
+➜  ex00 git:(master) norminette 
+ft_putchar.c: OK!
+main.c: OK!
+rush04.c: OK!
+➜  ex00 git:(master) 
+➜  ex00 git:(master) 
+

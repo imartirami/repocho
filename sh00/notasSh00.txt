@@ -1,0 +1,8 @@
+Ojo no hay acentos en le teclado.
+
+Comandos usados en los ejercicios:
+6. para ignorar archivo hay que poner debajo del comando que esta dentro del archivo git_ignore lo siguiente: echo "*.txt" >> .git/info/exclude       en este caso ignora archiivos acabados en .txt tambien funciona con esto git check-ignore *
+7. patch a sw.diff -o b // -o significa salida de un nuevo archivo / diff -u a b > sw.diff se crea asi el diff.. -u unified que aparezcan ambos archiovos
+8. No comando necesario
+9. primero compilar file -C -m ft_magic /////// file --magic-file ft_magic.mgc nombreArchivoAevaluar
+

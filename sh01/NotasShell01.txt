@@ -1,0 +1,11 @@
+1. No hay comandos necesarios que apuntar
+2. find . type f -name '*.sh' -printf '%f\n' | sed 's/\.sh$//' // "." del find busca recursivamente desde el directorio actual, -type f busca archivos normales obviando directorios, -name '*.sh' busca scripts de shell solamente..., -printf '%f\n' %f nombre sin el preficjo del directorio y \n salto al final, sed trabaja asi: 's/.../.../ a la izquierda lo que queremos substituir i a la derecha el espacio ' . escapado y barras tambien para que o las obvie i no interprete el punto como "todos"
+3. find . \( -type f -o -type d \) | wc -l >> -o és or, | pasa la sortida del find a wc -l, aquest últim enumera el nombre de llistes (num arxius i directoris)
+4. No hay comentarios
+5. 
+6. ls -l | awk 'NR%2' >> ls -l lista larga, awk lenguaje de procesador de texto para extraer campos, separar campos, filtrar lineas, transformar texto // NR Register Number (linea) % de 2 = par o impar
+7.
+8. ls -1 rev | awk 'NR%1'
+8. cat /etc/passwd | sed '/^#/d; 1d; s/:.*//' | awk 'NR%2==0' | rev | sort -r | sed "$FT_LINE1"','"$FT_LINE2"'!d' | tr '\n' ' ' | sed 's/ /, /g; s#, $#.#' | tr -d '\n' 
+9. Preguntar no tengo ni idea
+

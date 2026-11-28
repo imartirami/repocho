@@ -1,0 +1,15 @@
+OJO HACER QUE FUNCIONE, LUEGO SI ESO MALLOC...
+
+Previo: /*Aqui pondremos las validaciones
+	printf("%s\n", str[1]);
+	printf("%s\n", str[0]);
+	printf("%d\n", n);*/
+	El array de numeros que se introduce como segundo argumento esta en el indice "1"...
+	luego tendremos que pasar la string... me estaba complicando la vida... lo haremos con char...
+
+MAIN:
+	Aqui vamos a validar los argumentos que recibe como parametros main...
+	- Contar el numero de argumentos, es decir, los numeros
+	que hay en el array de ints que hemos generado con el 
+	atoi (ojo que el nombre del archivo cuenta)
+	- Validar que sean mayores de uno y menores de 4
